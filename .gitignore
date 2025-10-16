@@ -1,0 +1,21 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Build directories
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# Editor settings
+*.swp
+*.swo
+.vscode/
+.idea/
